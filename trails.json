@@ -1,0 +1,8 @@
+[
+  {"name": "Bear Mountain Loop", "state": "CT", "difficulty": "Hard", "length": "6.5 miles"},
+  {"name": "Cadillac Mountain", "state": "ME", "difficulty": "Moderate", "length": "4.4 miles"},
+  {"name": "Mount Monadnock", "state": "NH", "difficulty": "Hard", "length": "3.8 miles"},
+  {"name": "Camel's Hump", "state": "VT", "difficulty": "Hard", "length": "6.0 miles"},
+  {"name": "Sleeping Giant", "state": "CT", "difficulty": "Moderate", "length": "1.5 miles"},
+  {"name": "Bash Bish Falls", "state": "MA", "difficulty": "Easy", "length": "0.6 miles"}
+]

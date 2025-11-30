@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New England Trail Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-main">
+        <h1>🌲 NE Trail Finder</h1>
+        <p>Explore the best hikes in New England</p>
+    </header>
+
+    <main class="container">
+        
+        <section class="safety-section">
+            <h2>Hiker Safety Checklist</h2>
+            <ul class="safety-list">
+                <li>Bring 2 liters of water per person.</li>
+                <li>Carry a physical map (batteries die).</li>
+                <li>Tell someone where you are going.</li>
+                <li>Check the weather before leaving.</li>
+            </ul>
+        </section>
+
+        <section class="data-section">
+            <h2>Top Rated Trails</h2>
+            <button id="load-btn" class="btn-custom">Load Trail Data</button>
+            
+            <table id="trail-table">
+                <thead>
+                    <tr>
+                        <th>Trail Name</th>
+                        <th>State</th>
+                        <th>Difficulty</th>
+                        <th>Length</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body">
+                    </tbody>
+            </table>
+        </section>
+
+        <section class="contact-section">
+            <h2>Suggest a Trail</h2>
+            <div id="form-feedback" class="feedback-msg"></div>
+            
+            <form id="suggestion-form">
+                <div class="form-group">
+                    <label for="hiker-name">Your Name:</label>
+                    <input type="text" id="hiker-name" placeholder="John Doe">
+                </div>
+
+                <div class="form-group">
+                    <label for="hiker-email">Email:</label>
+                    <input type="email" id="hiker-email" placeholder="john@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="trail-state">State:</label>
+                    <select id="trail-state">
+                        <option value="">--Select State--</option>
+                        <option value="CT">Connecticut</option>
+                        <option value="MA">Massachusetts</option>
+                        <option value="VT">Vermont</option>
+                        <option value="NH">New Hampshire</option>
+                        <option value="ME">Maine</option>
+                        <option value="RI">Rhode Island</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-custom">Submit Suggestion</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 New England Trail Finder</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
